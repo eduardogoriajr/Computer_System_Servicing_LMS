@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Learn2BuildIT</title>
+  <title>Exercises - Learn2BuildIT</title>
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
   <header>
-    <a href="LandingPage.html">
+    <a href="Home.html">
       <img src="logo.png" alt="Learn2BuildIT Logo" class="logo-img" />
     </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav>
       <ul>
         <li><a href="Home.html">Home</a></li>
@@ -22,34 +23,71 @@
     </nav>
   </header>
 
-  <h1>Exercise</h1>
-
-
   <main>
+    <div class="page-header">
+      <h1>Exercises &amp; Assessments</h1>
+      <p>Test your knowledge with quizzes, component labeling, and hands-on PC building.</p>
+    </div>
+
     <section class="module-container">
       <div class="module">
-        <h3>Quiz Assessment 1: Module 1 & 2</h3>
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-free">Free</span>
+            <span class="badge badge-done hidden" data-progress-key="quiz1Score" data-total="10"></span>
+          </div>
+          <h3>Quiz Assessment 1: Module 1 &amp; 2</h3>
+          <p>10-question multiple-choice quiz covering CSS fundamentals and hardware installation.</p>
+        </div>
         <a href="quiz1.html" class="module-btn">Take Quiz</a>
       </div>
+
       <div class="module">
-        <h3>Quiz Assessment 2: Module 3 & 4</h3>
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-free">Free</span>
+            <span class="badge badge-done hidden" data-progress-key="quiz2Score" data-total="10"></span>
+          </div>
+          <h3>Quiz Assessment 2: Module 3 &amp; 4</h3>
+          <p>10-question multiple-choice quiz covering software troubleshooting and networking.</p>
+        </div>
         <a href="quiz2.html" class="module-btn">Take Quiz</a>
       </div>
+
       <div class="module">
-        <h3>Computer Labeling Quiz</h3>
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-premium">Premium</span>
+            <span class="badge badge-done hidden" data-progress-key="quiz3Score" data-total="8"></span>
+          </div>
+          <h3>Computer Labeling Quiz</h3>
+          <p>Identify 8 core computer hardware components from labeled system diagrams.</p>
+        </div>
         <a href="quiz3.html" class="module-btn premium-quiz">Take Quiz</a>
       </div>
-  <div class="module">
-    <h3>Computer Building</h3>
-    <a href="quiz4.html" class="module-btn premium-quiz">Simulate</a>
-  </div>
+
+      <div class="module">
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-premium">Premium</span>
+            <span class="badge badge-done hidden" data-progress-key="quiz4Done" data-total="1"></span>
+          </div>
+          <h3>Computer Building Simulation</h3>
+          <p>Interactive drag-and-drop or click-to-place PC assembly exercise on a motherboard.</p>
+        </div>
+        <a href="quiz4.html" class="module-btn premium-quiz">Simulate</a>
+      </div>
     </section>
 
     <!-- Premium Popup -->
-    <div id="premium-popup" class="popup-overlay hidden">
+    <div id="premium-popup" class="popup-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="premium-popup-title">
       <div class="popup-box">
-        <p>Access to this feature requires a Premium account.</p>
-        <button id="premium-ok-btn">OK</button>
+        <h3 id="premium-popup-title">Premium Feature</h3>
+        <p>Access to this exercise requires a Premium account.</p>
+        <div class="popup-actions">
+          <button id="premium-cancel-btn" type="button" class="cancel-btn">Cancel</button>
+          <button id="premium-ok-btn" type="button">Upgrade on Profile</button>
+        </div>
       </div>
     </div>
   </main>

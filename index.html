@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn2BuildIT - Computer System Servicing LMS</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="landing">
+  <header>
+    <a href="index.html">
+      <img src="logo.png" alt="Learn2BuildIT Logo" class="logo-img" />
+    </a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="landleft">
+        <img src="landingphoto.jpg" alt="PC Building" class="landingphoto" />
+      </div>
+      <div class="landright">
+        <h1>Master Computer System Servicing</h1>
+        <p>
+          Register or sign in to access structured CSS modules, interactive quizzes, and our PC building simulator.
+        </p>
+
+        <div id="continue-session" class="continue-banner hidden">
+          <span>Signed in as <strong id="continue-username"></strong></span>
+          <a href="Home.html" class="btn">Continue to Dashboard</a>
+        </div>
+
+        <div class="auth-forms">
+          <form class="login-form">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username" aria-label="Login Username" required>
+            <input type="password" placeholder="Password" aria-label="Login Password" required>
+            <button type="submit">Login</button>
+          </form>
+          <form class="register-form">
+            <h2>Register</h2>
+            <input type="text" placeholder="Username" aria-label="Register Username" required>
+            <input type="email" placeholder="Email" aria-label="Register Email" required>
+            <input type="password" placeholder="Password (min 4 chars)" aria-label="Register Password" minlength="4" required>
+            <button type="submit">Create Account</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Why Choose Learn2BuildIT?</h2>
+      <div class="feature-list">
+        <div class="feature-item">
+          <h3>Beginner-Friendly</h3>
+          <p>Step-by-step modules designed for beginners. No prior experience needed.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Hands-On Learning</h3>
+          <p>Interactive guides, labeling quizzes, and a PC builder simulator that reinforce learning through practice.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Self-Paced Progress</h3>
+          <p>Track your quiz scores and simulation milestones directly on your learner profile.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <h2>How It Works</h2>
+      <ol>
+        <li>Create a free account or sign in above.</li>
+        <li>Learn basic computer components and their functions in Modules 1–4.</li>
+        <li>Test your knowledge with practical quizzes and component labeling.</li>
+        <li>Practice assembling hardware in the interactive PC Builder simulator.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Learn2BuildIT. All rights reserved.</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

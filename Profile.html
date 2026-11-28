@@ -8,9 +8,10 @@
 </head>
 <body>
   <header>
-    <a href="LandingPage.html">
+    <a href="Home.html">
       <img src="logo.png" alt="Learn2BuildIT Logo" class="logo-img" />
     </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav>
       <ul>
         <li><a href="Home.html">Home</a></li>
@@ -23,15 +24,31 @@
   </header>
 
   <main>
+    <div class="page-header">
+      <h1>Learner Profile</h1>
+      <p>Manage your account membership and track your assessment progress.</p>
+    </div>
+
     <section class="profile-section">
       <div class="profile-card">
         <img src="user-avatar.png" alt="User Avatar" class="profile-avatar">
-        <h2 id="profile-username"></h2>
-        <div id="user-status" class="user-status free">
-          Free User
+        <h2 id="profile-username">Guest</h2>
+        <div id="user-status" class="user-status free">Free User</div>
+        <div class="profile-actions">
+          <button id="become-premium-btn" type="button">Become Premium</button>
+          <button id="reset-progress-btn" type="button" class="btn-secondary">Reset Progress</button>
+          <button id="logout-btn" type="button">Logout</button>
         </div>
-        <button id="become-premium-btn">Become Premium</button>
-        <button id="logout-btn" style="margin-top:16px;background:#e74c3c;color:#fff;">Logout</button>
+      </div>
+    </section>
+
+    <section class="progress-wrapper">
+      <div class="progress-header">
+        <span>Overall Exercise Completion</span>
+        <span id="overall-progress-text">0 / 4 Completed (0%)</span>
+      </div>
+      <div class="progress-bar">
+        <div id="overall-progress-fill" class="progress-fill"></div>
       </div>
     </section>
 
@@ -45,8 +62,12 @@
         <p id="quiz2-txt">Incomplete</p>
       </div>
       <div class="card">
-        <h3>Quiz 3</h3>
+        <h3>Quiz 3 (Labeling)</h3>
         <p id="quiz3-txt">Incomplete</p>
+      </div>
+      <div class="card">
+        <h3>PC Builder</h3>
+        <p id="quiz4-txt">Incomplete</p>
       </div>
     </section>
   </main>
@@ -55,37 +76,37 @@
     <p>&copy; 2025 Learn2BuildIT. All rights reserved.</p>
   </footer>
 
-  <div id="payment-modal">
+  <div id="payment-modal" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title">
     <div class="payment-modal-content">
-      <h3>Enter Payment Details</h3>
+      <h3 id="payment-modal-title">Upgrade to Premium (Demo)</h3>
+      <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0;">Demo checkout — placeholder card details only. No card information is stored or charged.</p>
       <form id="payment-form" autocomplete="off">
         <div class="payment-form-group">
-          <label for="card-number">Card Number</label>
-          <input type="text" id="card-number" maxlength="19">
+          <label for="card-number">Demo Card Number</label>
+          <input type="text" id="card-number" maxlength="19" value="4242 4242 4242 4242" readonly>
         </div>
         <div class="payment-form-row">
           <div>
             <label for="exp-month">Month</label>
-            <input type="text" id="exp-month" maxlength="2">
+            <input type="text" id="exp-month" maxlength="2" value="12" readonly>
           </div>
           <div>
             <label for="exp-year">Year</label>
-            <input type="text" id="exp-year" maxlength="2">
+            <input type="text" id="exp-year" maxlength="2" value="28" readonly>
           </div>
           <div>
             <label for="cvv">CVV</label>
-            <input type="text" id="cvv" maxlength="4">
+            <input type="text" id="cvv" maxlength="4" value="123" readonly>
           </div>
         </div>
         <div class="payment-form-actions">
           <button type="button" id="cancel-payment" class="cancel-btn">Cancel</button>
-          <button type="submit" class="pay-btn">Pay</button>
+          <button type="submit" class="pay-btn">Activate Premium</button>
         </div>
       </form>
     </div>
   </div>
 
-<script src="scripts.js"></script>
-
+  <script src="scripts.js"></script>
 </body>
 </html>

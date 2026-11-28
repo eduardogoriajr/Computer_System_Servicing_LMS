@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Learn2BuildIT</title>
+  <title>Modules - Learn2BuildIT</title>
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
   <header>
-    <a href="LandingPage.html">
+    <a href="Home.html">
       <img src="logo.png" alt="Learn2BuildIT Logo" class="logo-img" />
     </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav>
       <ul>
         <li><a href="Home.html">Home</a></li>
@@ -22,36 +23,68 @@
     </nav>
   </header>
 
-  <h1>Modules</h1>
-
-<main>
-  <section class="module-container">
-      <div class="module">
-        <h3>Module 1: Introduction to Computer System Servicing</h3>
-        <a href="Module 1.pdf" class="module-btn" target="_blank">View PDF</a>
-      </div>
-      <div class="module">
-        <h3>Module 2: Hardware Installation and Configuration</h3>
-        <a href="Module 2.pdf" class="module-btn" target="_blank">View PDF</a>
-      </div>
-      <div class="module">
-        <h3>Module 3: Software Installation and Troubleshooting</h3>
-        <a href="Module 3.pdf" class="module-btn" target="_blank">View PDF</a>
-      </div>
-      <div class="module">
-        <h3>Module 4: Networking and Online Tools for Support</h3>
-        <a href="Module 4.pdf" class="module-btn premium-module" target="_blank">View PDF</a>
-      </div>
+  <main>
+    <div class="page-header">
+      <h1>Learning Modules</h1>
+      <p>Study each Computer System Servicing module before taking the corresponding assessment.</p>
     </div>
-  </section>
 
-</main>
+    <section class="module-container">
+      <div class="module">
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-free">Free</span>
+          </div>
+          <h3>Module 1: Introduction to Computer System Servicing</h3>
+          <p>Learn the core roles of a CSS technician, safety precautions, ESD protection, and essential tools.</p>
+        </div>
+        <a href="Module 1.pdf" class="module-btn" target="_blank" rel="noopener">View PDF</a>
+      </div>
 
-<!-- Premium Popup -->
-  <div id="premium-popup" class="popup-overlay hidden">
+      <div class="module">
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-free">Free</span>
+          </div>
+          <h3>Module 2: Hardware Installation and Configuration</h3>
+          <p>Understand motherboards, CPUs, RAM, storage drives, and proper hardware assembly procedures.</p>
+        </div>
+        <a href="Module 2.pdf" class="module-btn" target="_blank" rel="noopener">View PDF</a>
+      </div>
+
+      <div class="module">
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-free">Free</span>
+          </div>
+          <h3>Module 3: Software Installation and Troubleshooting</h3>
+          <p>Master OS installation, driver configuration, system utilities, and common software diagnostics.</p>
+        </div>
+        <a href="Module 3.pdf" class="module-btn" target="_blank" rel="noopener">View PDF</a>
+      </div>
+
+      <div class="module">
+        <div>
+          <div class="module-meta">
+            <span class="badge badge-premium">Premium</span>
+          </div>
+          <h3>Module 4: Networking and Online Tools for Support</h3>
+          <p>Explore network cabling, IP configuration, remote support tools, and network troubleshooting.</p>
+        </div>
+        <a href="Module 4.pdf" class="module-btn premium-module" target="_blank" rel="noopener">View PDF</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Premium Popup -->
+  <div id="premium-popup" class="popup-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="premium-popup-title">
     <div class="popup-box">
-      <p>Access to this feature requires a Premium account.</p>
-      <button id="premium-ok-btn">OK</button>
+      <h3 id="premium-popup-title">Premium Feature</h3>
+      <p>Access to this module requires a Premium account.</p>
+      <div class="popup-actions">
+        <button id="premium-cancel-btn" type="button" class="cancel-btn">Cancel</button>
+        <button id="premium-ok-btn" type="button">Upgrade on Profile</button>
+      </div>
     </div>
   </div>
 

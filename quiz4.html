@@ -2,45 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>PC Builder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Builder Simulation - Learn2BuildIT</title>
   <link rel="stylesheet" href="pcbuilder.css">
 </head>
 <body>
+  <div class="builder-topbar">
+    <a href="Exercise.html" class="back-button">&larr; Back to Exercise</a>
+    <span id="build-counter" class="build-counter">0 / 4 Components Installed</span>
+    <button id="reset-build-btn" type="button" class="reset-button">Reset Build</button>
+  </div>
 
-  <a href="exercise.html" class="back-button">Back to Exercise</a>
   <h1>Build the Computer</h1>
+  <p class="builder-subtitle">Drag each component onto its matching motherboard slot, or click a component and then click its slot.</p>
+
+  <div id="builder-feedback" class="builder-feedback" aria-live="polite">Select or drag a component to begin assembling.</div>
 
   <div class="pc-area">
     <div class="motherboard-container">
       <img src="mb.jpg" class="motherboard-img" alt="Motherboard">
 
-      <div class="slot" id="cpu-slot"></div>
-      <div class="slot2" id="gpu-slot"></div>
-      <div class="slot3" id="ram-slot"></div>
-      <div class="slot" id="cooler-slot"></div>
+      <div class="slot" id="cpu-slot" data-accept="cpu" title="CPU Socket" tabindex="0"></div>
+      <div class="slot2" id="gpu-slot" data-accept="gpu" title="PCIe GPU Slot" tabindex="0"></div>
+      <div class="slot3" id="ram-slot" data-accept="ram" title="RAM DIMM Slot" tabindex="0"></div>
+      <div class="slot" id="cooler-slot" data-accept="cooler" title="CPU Cooler Mount" tabindex="0"></div>
     </div>
 
-    <div class="parts-panel">
-      <div class="part" draggable="true" id="cpu">
+    <div class="parts-panel" aria-label="Available Components">
+      <h2>Components</h2>
+      <div class="part" draggable="true" id="cpu" tabindex="0" role="button" aria-label="Select CPU">
         <img src="cpu.png" alt="CPU">
         <span>CPU</span>
       </div>
-      <div class="part" draggable="true" id="gpu">
+      <div class="part" draggable="true" id="gpu" tabindex="0" role="button" aria-label="Select GPU">
         <img src="gpu.png" alt="GPU">
         <span>GPU</span>
       </div>
-      <div class="part" draggable="true" id="ram">
+      <div class="part" draggable="true" id="ram" tabindex="0" role="button" aria-label="Select RAM">
         <img src="ram.png" alt="RAM">
         <span>RAM</span>
       </div>
-      <div class="part" draggable="true" id="cooler">
+      <div class="part" draggable="true" id="cooler" tabindex="0" role="button" aria-label="Select Cooler">
         <img src="fan.png" alt="Cooler">
         <span>Cooler</span>
       </div>
     </div>
   </div>
 
-  <script src="pcbuilder.js"></script>
+  <div id="build-complete-banner" class="build-complete hidden">
+    <h2>Build Complete!</h2>
+    <p>All 4 core components have been installed properly. Your progress has been saved to your Profile.</p>
+    <a href="Profile.html" class="back-button">View Profile Progress</a>
+  </div>
 
+  <script src="pcbuilder.js"></script>
 </body>
 </html>

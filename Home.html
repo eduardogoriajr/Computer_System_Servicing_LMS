@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Learn2BuildIT</title>
+  <title>Home - Learn2BuildIT</title>
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
   <header>
-    <a href="LandingPage.html">
+    <a href="Home.html">
       <img src="logo.png" alt="Learn2BuildIT Logo" class="logo-img" />
     </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav>
       <ul>
         <li><a href="Home.html">Home</a></li>
@@ -22,31 +23,41 @@
     </nav>
   </header>
 
- <main>
-  <section class="homeIntro">
-    <h1><span style="font-weight: bold; color: #007BFF;">Learn2BuildIT</span> is a free LMS website</h1>
-    <h1>to learn about Computer System Servicing</h1>
-  </section>
+  <main>
+    <section class="homeIntro">
+      <h1><span style="color: var(--primary);">Learn2BuildIT</span> is a free LMS website</h1>
+      <h1>to learn Computer System Servicing</h1>
+      <p>Explore structured study modules, test your knowledge with interactive quizzes, and practice building a PC step by step.</p>
+      <div class="hero-actions">
+        <a href="Modules.html" class="btn">Explore Modules</a>
+        <a href="Exercise.html" class="btn btn-secondary">Take Exercises</a>
+      </div>
+    </section>
 
-  <section class="homeFeatures">
-    <div class="F1">
-        <img src="fp1.jpg" alt"Learn2BuildITBenefits" class="feature-image">
-        <h1>Learn CSS</h1>
-    </div>
-    <div class="F2">
-        <img src="fp2.jpg" alt"Learn2BuildITBenefits" class="feature-image">
-        <h1>Assess your Skills</h1>
-    </div>
-    <div class="F3">
-        <img src="fp3.jpg" alt"Learn2BuildITBenefits" class="feature-image">
-        <h1>Review Opportunities</h1>
-    </div>
-  </section>
-
-</main>
+    <section class="homeFeatures">
+      <div class="F1">
+        <img src="fp1.jpg" alt="Learn Computer System Servicing" class="feature-image">
+        <h2>Learn CSS</h2>
+        <p>Read through beginner-friendly PDF modules covering hardware, software, and networking.</p>
+        <a href="Modules.html" class="module-btn">View Modules</a>
+      </div>
+      <div class="F2">
+        <img src="fp2.jpg" alt="Assess your Skills" class="feature-image">
+        <h2>Assess your Skills</h2>
+        <p>Challenge yourself with multiple-choice assessments, labeling tasks, and PC assembly.</p>
+        <a href="Exercise.html" class="module-btn">Start Exercises</a>
+      </div>
+      <div class="F3">
+        <img src="fp3.jpg" alt="Review Progress" class="feature-image">
+        <h2>Track Progress</h2>
+        <p>View your completed quizzes, scores, and membership status on your personal profile.</p>
+        <a href="Profile.html" class="module-btn">View Profile</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>© 2025 Learn2BuildIT. All rights reserved.</p>
+    <p>&copy; 2025 Learn2BuildIT. All rights reserved.</p>
   </footer>
 
   <script src="scripts.js"></script>
